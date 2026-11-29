@@ -1,39 +1,39 @@
 {
   "github": {
-    "stars": 385,
+    "stars": 412,
     "commits": 4163,
     "prs": 24,
-    "repos_counted": 28,
+    "repos_counted": 30,
     "languages": [
       {
         "name": "Python",
-        "bytes": 2493061,
-        "percentage": 70.04
+        "bytes": 2580359,
+        "percentage": 70.75
       },
       {
         "name": "TypeScript",
         "bytes": 658858,
-        "percentage": 18.51
+        "percentage": 18.07
       },
       {
         "name": "R",
         "bytes": 314786,
-        "percentage": 8.84
+        "percentage": 8.63
       },
       {
         "name": "Shell",
         "bytes": 23360,
-        "percentage": 0.66
+        "percentage": 0.64
       },
       {
         "name": "SCSS",
         "bytes": 20222,
-        "percentage": 0.57
+        "percentage": 0.55
       },
       {
         "name": "JavaScript",
         "bytes": 18552,
-        "percentage": 0.52
+        "percentage": 0.51
       },
       {
         "name": "Dockerfile",
@@ -67,9 +67,9 @@
       }
     ]
   },
-  "updated_at": "2026-11-28T10:38:40.482391+00:00",
+  "updated_at": "2026-11-29T10:42:03.248433+00:00",
   "scholar": {
-    "citations": 741,
+    "citations": 743,
     "h_index": 7,
     "citations_per_year": {
       "2019": 5,
@@ -79,7 +79,7 @@
       "2023": 81,
       "2024": 110,
       "2025": 151,
-      "2026": 240
+      "2026": 241
     }
   },
   "linkedin": {
