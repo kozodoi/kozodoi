@@ -1,75 +1,70 @@
 {
   "github": {
-    "stars": 412,
+    "stars": 367,
     "commits": 4166,
     "prs": 24,
-    "repos_counted": 30,
+    "repos_counted": 27,
     "languages": [
       {
         "name": "Python",
-        "bytes": 2580359,
-        "percentage": 70.75
+        "bytes": 2006798,
+        "percentage": 72.3
       },
       {
         "name": "TypeScript",
-        "bytes": 658858,
-        "percentage": 18.07
+        "bytes": 380714,
+        "percentage": 13.72
       },
       {
         "name": "R",
         "bytes": 314786,
-        "percentage": 8.63
-      },
-      {
-        "name": "Shell",
-        "bytes": 23360,
-        "percentage": 0.64
+        "percentage": 11.34
       },
       {
         "name": "SCSS",
         "bytes": 20222,
-        "percentage": 0.55
+        "percentage": 0.73
+      },
+      {
+        "name": "Shell",
+        "bytes": 20178,
+        "percentage": 0.73
       },
       {
         "name": "JavaScript",
-        "bytes": 18552,
-        "percentage": 0.51
-      },
-      {
-        "name": "Dockerfile",
-        "bytes": 11133,
-        "percentage": 0.31
+        "bytes": 16682,
+        "percentage": 0.6
       },
       {
         "name": "CSS",
-        "bytes": 10076,
-        "percentage": 0.28
+        "bytes": 5038,
+        "percentage": 0.18
+      },
+      {
+        "name": "Dockerfile",
+        "bytes": 4713,
+        "percentage": 0.17
       },
       {
         "name": "Makefile",
-        "bytes": 3985,
-        "percentage": 0.11
+        "bytes": 2839,
+        "percentage": 0.1
       },
       {
         "name": "Ruby",
         "bytes": 1945,
-        "percentage": 0.05
-      },
-      {
-        "name": "Ragel",
-        "bytes": 1913,
-        "percentage": 0.05
+        "percentage": 0.07
       },
       {
         "name": "Smarty",
         "bytes": 1750,
-        "percentage": 0.05
+        "percentage": 0.06
       }
     ]
   },
-  "updated_at": "2026-12-01T19:36:41.747039+00:00",
+  "updated_at": "2026-12-03T00:44:08.909456+00:00",
   "scholar": {
-    "citations": 744,
+    "citations": 745,
     "h_index": 7,
     "citations_per_year": {
       "2019": 5,
@@ -78,8 +73,8 @@
       "2022": 73,
       "2023": 81,
       "2024": 110,
-      "2025": 151,
-      "2026": 242
+      "2025": 149,
+      "2026": 245
     }
   },
   "linkedin": {
@@ -108,7 +103,7 @@
         "date": "2026-11-11T14:13:48.842Z",
         "text": "Happy to share that our paper \"NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria\" has been accepted at a NeurIPS 2026 workshop in Atlanta!  🎉 \n\nWhen an AI model gets a question about Nigeria wrong in Yorùbá, there are two possible reasons. Either it knows the fact but loses it in the language, or it never learned the fact at all. Benchmarks that translate generic questions into African languages cannot tell the two apart.\n\nNaijaFacts can. Native speakers wrote questions grounded in Nigeria's official statistics. We asked each one in five languages (English, Nigerian Pidgin, Yorùbá, Igbo and Hausa) about Nigeria, the UK and the US.\n\nWhat we found across 8 models:\n- Asked in English, LLMs score 49 to 50% on UK and US statistics, but 20% on Nigeria\n- Letting LLMs answer in English instead of the question's language recovers almost nothing\n- Across all 54 African countries, frontier models score 96% on culture but 26% on statistics\n\nThis means that serving African users needs models with more African training data, not just African languages.\n\n  🎥 Attached is a 2-minute explainer (sound on)\n  🔗 Paper: https://lnkd.in/eUwunCH9\n\n🙌 Grateful to my co-authors Zainab A., Nikita Kozodoi, PhD and Jack Butler at Amazon Web Services (AWS) Forward Deployed Engineering, and to our collaborators at Obafemi Awolowo University!",
         "video": true,
-        "reactions": 60,
+        "reactions": 61,
         "comments": 8,
         "shares": 0,
         "attachment": null,
