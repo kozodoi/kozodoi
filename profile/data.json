@@ -1,7 +1,7 @@
 {
   "github": {
     "stars": 412,
-    "commits": 4170,
+    "commits": 4194,
     "prs": 24,
     "repos_counted": 30,
     "languages": [
@@ -67,9 +67,9 @@
       }
     ]
   },
-  "updated_at": "2026-12-04T03:21:54.952859+00:00",
+  "updated_at": "2026-12-05T10:56:25.709976+00:00",
   "scholar": {
-    "citations": 747,
+    "citations": 752,
     "h_index": 8,
     "citations_per_year": {
       "2019": 5,
@@ -79,7 +79,7 @@
       "2023": 81,
       "2024": 110,
       "2025": 149,
-      "2026": 247
+      "2026": 252
     }
   },
   "linkedin": {
