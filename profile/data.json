@@ -1,7 +1,7 @@
 {
   "github": {
-    "stars": 387,
-    "commits": 3607,
+    "stars": 386,
+    "commits": 3630,
     "prs": 24,
     "repos_counted": 28,
     "languages": [
@@ -67,9 +67,9 @@
       }
     ]
   },
-  "updated_at": "2026-12-21T09:14:52.662647+00:00",
+  "updated_at": "2026-12-22T09:13:45.067415+00:00",
   "scholar": {
-    "citations": 777,
+    "citations": 781,
     "h_index": 8,
     "citations_per_year": {
       "2019": 5,
@@ -78,13 +78,25 @@
       "2022": 72,
       "2023": 81,
       "2024": 110,
-      "2025": 146,
-      "2026": 280
+      "2025": 147,
+      "2026": 283
     }
   },
   "linkedin": {
     "profile": "https://www.linkedin.com/in/kozodoi/",
     "posts": [
+      {
+        "id": "7541052760016949248",
+        "url": "https://www.linkedin.com/posts/kozodoi_back-from-neurips-in-sydney-together-activity-7541052760016949248-3k9h",
+        "date": "2026-12-22T08:11:23.973Z",
+        "text": "Back from NeurIPS in Sydney! 🇦🇺\n\nTogether with my AWS FDE colleagues, I presented 5 workshop papers on LLM optimization, model merging, interpretability and evaluation, and hosted Q&A sessions and live AI demos at the Amazon booth.\n\nWhat excites me most is how quickly things are shifting. AI safety and reward hacking are now core topics across the field, and some of the most relevant invited talks come from philosophers. Many people are also actively working on automating AI research itself, which makes it hard to predict what conferences like NeurIPS will look like in 1-2 years.\n\nFeels great to be part of this community. Going into 2027 optimistic and a little cautious about what comes next.",
+        "video": false,
+        "reactions": 11,
+        "comments": 0,
+        "shares": 0,
+        "attachment": null,
+        "image": "https://raw.githubusercontent.com/kozodoi/kozodoi/master/profile/linkedin/7541052760016949248.jpg"
+      },
       {
         "id": "7529650328271659009",
         "url": "https://www.linkedin.com/posts/kozodoi_neurips-2026-activity-7529650328271659009-V5z1",
@@ -190,18 +202,6 @@
         "shares": 2,
         "attachment": null,
         "image": "https://raw.githubusercontent.com/kozodoi/kozodoi/master/profile/linkedin/7501383431176675328.jpg"
-      },
-      {
-        "id": "7500129781859147776",
-        "url": "https://www.linkedin.com/posts/kozodoi_i-completed-all-four-anthropic-certifications-activity-7500129781859147776-Gkbe",
-        "date": "2026-08-31T09:58:05.668Z",
-        "text": "🎓 I completed all four Anthropic certifications this month: Associate, Developer, Architect Foundations, and Architect Professional.\n\nThe material generalizes well beyond Claude. Context management, tool and prompt design, MCP, evaluation, and cost and latency tradeoffs are the same problems whether you build on Claude, Codex, Kiro, or anything else. I face most of these regularly in customer projects.\n\nI would recommend these exams to two groups: anyone building AI agents, and engineers who use coding assistants daily and want to get more out of them. Preparing for the exams showed me a few gaps in my own setup.",
-        "video": false,
-        "reactions": 58,
-        "comments": 6,
-        "shares": 0,
-        "attachment": null,
-        "image": "https://raw.githubusercontent.com/kozodoi/kozodoi/master/profile/linkedin/7500129781859147776.jpg"
       }
     ]
   },
