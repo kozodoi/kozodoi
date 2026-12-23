@@ -281,8 +281,8 @@ def store_image(target: dict, name: str, cdn_base: str, out_dir: str, folder: st
     Parameters
     ----------
     target : dict
-        Post or attachment holding a ``source_image`` key; ``image`` is set to the
-        stable URL, or to None when there is no image or it cannot be saved
+        Post or attachment; when it holds a ``source_image`` key, ``image`` is set to
+        the stable URL, or to None when there is no image or it cannot be saved
     name : str
         File name stem for the saved image
     cdn_base : str
@@ -292,6 +292,8 @@ def store_image(target: dict, name: str, cdn_base: str, out_dir: str, folder: st
     folder : str
         Image folder under the output directory, one per network
     """
+    if "source_image" not in target:
+        return  # saved by an earlier run
     source = target.pop("source_image")
     target["image"] = None
     if not source:
@@ -309,7 +311,7 @@ def store_images(posts: list[dict], cdn_base: str, out_dir: str, folder: str = "
     Parameters
     ----------
     posts : list[dict]
-        Merged posts; only those from this run still carry signed source URLs
+        Merged posts; only images found in this run still carry source URLs
     cdn_base : str
         Public base URL the saved images are served from
     out_dir : str
@@ -317,9 +319,9 @@ def store_images(posts: list[dict], cdn_base: str, out_dir: str, folder: str = "
     folder : str
         Image folder under the output directory, one per network
     """
-    for post in (p for p in posts if "source_image" in p):
+    for post in posts:
         store_image(post, post["id"], cdn_base, out_dir, folder)
-        if post["attachment"]:
+        if post.get("attachment"):
             store_image(post["attachment"], f"{post['id']}-attachment", cdn_base, out_dir, folder)
 
 

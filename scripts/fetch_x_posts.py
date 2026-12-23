@@ -27,6 +27,14 @@ cost nothing; a call costs well under a tenth of a cent. Without an API key, or
 when the call fails, every post is shown except those a word-overlap check
 finds repeated on LinkedIn, so the feed degrades rather than breaks.
 
+OLD POSTS AND MISSING PREVIEWS
+------------------------------
+What a scraper returns varies from week to week: one run came back without any
+quoted posts and with posts from years ago. The site hides a short post that has
+no picture or preview, so losing the quoted posts emptied the X side of the feed.
+A picture or quoted post missing from a fresh copy is therefore kept from the
+other scraper or the last snapshot, and posts older than MAX_AGE_DAYS are left out.
+
 FAILURES
 --------
 Nothing here may hold LinkedIn back. Any X failure, an empty result, an outage
@@ -56,7 +64,7 @@ import os
 import re
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from fetch_linkedin_posts import (
     CREDENTIAL_ERRORS,
@@ -96,6 +104,9 @@ STOPWORDS = frozenset(
 OVERLAP_THRESHOLD = 0.6
 OVERLAP_MIN_WORDS = 6
 MAX_DAYS_APART = 7
+
+# older posts are dropped, so a scraper digging up the archive cannot fill the feed
+MAX_AGE_DAYS = 365
 
 # X is fetched weekly, so a week plus a missed run before anyone is warned
 STALE_AFTER_DAYS = 9
@@ -267,6 +278,38 @@ def normalize_post(item: dict, handle: str, include_reposts: bool = False) -> di
     return post
 
 
+def keep_media(post: dict, known: dict | None) -> None:
+    """
+    Fill in the picture and quoted post a scraper left out, in place
+
+    Parameters
+    ----------
+    post : dict
+        The copy of a post that is kept, whose own values take precedence
+    known : dict | None
+        Another copy of the same post, from the other scraper (its images still
+        under ``source_image``) or the last snapshot (already under ``image``)
+    """
+    if not known:
+        return
+    if not (post.get("source_image") or post.get("image")):
+        for key in ("source_image", "image"):
+            if known.get(key):
+                post.pop("source_image", None)
+                post[key] = known[key]
+                post["video"] = known.get("video", False)
+                break
+    for key in ("attachment", "quote_of"):
+        if not post.get(key) and known.get(key):
+            post[key] = known[key]
+
+
+def drop_old_posts(posts: list[dict]) -> list[dict]:
+    """The posts from the last MAX_AGE_DAYS days"""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    return [post for post in posts if post["date"] >= cutoff]
+
+
 def fetch_posts(token: str, handle: str, count: int, include_reposts: bool = False) -> list[dict]:
     """
     Read the profile with every actor and merge what they return by post id
@@ -316,7 +359,7 @@ def fetch_posts(token: str, handle: str, count: int, include_reposts: bool = Fal
             summary = {k: first.get(k) for k in ("type", "id", "isReply", "message", "code") if k in first}
             print(f"  first item: author={author!r} {summary} keys={sorted(first)[:12]}")
         for post in found:
-            posts.setdefault(post["id"], post)
+            keep_media(posts.setdefault(post["id"], post), post)
     return sorted(posts.values(), key=lambda p: p["date"], reverse=True)
 
 
@@ -534,16 +577,19 @@ def update_posts() -> None:
 
     include_reposts = os.environ.get("X_INCLUDE_REPOSTS", "").strip().lower() in ("1", "true", "yes")
 
-    fresh = fetch_posts(token, handle, count, include_reposts)
+    fresh = drop_old_posts(fetch_posts(token, handle, count, include_reposts))
     if not fresh:
-        print("WARNING: keeping existing X posts, no actor returned any")
+        print("WARNING: keeping existing X posts, no actor returned any recent ones")
         return
 
     previous = load_previous_posts(out_dir, "x")
     if not include_reposts:
         # also drop plain reposts stored before they were switched off
         previous = [p for p in previous if not p.get("repost_of")]
-    posts = merge_posts(fresh, previous, count)
+    previous_by_id = {p["id"]: p for p in previous}
+    for post in fresh:
+        keep_media(post, previous_by_id.get(post["id"]))
+    posts = merge_posts(fresh, drop_old_posts(previous), count)
     try:
         with open(os.path.join(out_dir, "data.json")) as f:
             previous_filter = (json.load(f).get("x") or {}).get("filter") or {}
