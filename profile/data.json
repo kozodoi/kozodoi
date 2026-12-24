@@ -7,18 +7,18 @@
     "languages": [
       {
         "name": "Python",
-        "bytes": 2006798,
-        "percentage": 72.3
+        "bytes": 2008813,
+        "percentage": 72.32
       },
       {
         "name": "TypeScript",
         "bytes": 380714,
-        "percentage": 13.72
+        "percentage": 13.71
       },
       {
         "name": "R",
         "bytes": 314786,
-        "percentage": 11.34
+        "percentage": 11.33
       },
       {
         "name": "SCSS",
@@ -62,7 +62,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T17:45:40.622794+00:00",
+  "updated_at": "2026-12-24T09:00:42.394756+00:00",
   "scholar": {
     "citations": 784,
     "h_index": 8,
@@ -86,7 +86,7 @@
         "date": "2026-12-22T08:11:23.973Z",
         "text": "Back from NeurIPS in Sydney! 🇦🇺\n\nTogether with my AWS colleagues, I presented 5 workshop papers on LLM optimization, merging, interpretability and evaluation, and hosted Q&A sessions and live AI demos at the Amazon booth.\n\nWhat excites me most is how quickly things are shifting. AI safety and reward hacking are now core topics across the field, and some of the most relevant talks come from philosophers. Many people are also actively working on automating AI research itself, which makes it hard to predict what conferences like NeurIPS will look like in 1-2 years.\n\nFeels great to be part of this community. Going into 2027 optimistic and a little cautious about what comes next.",
         "video": false,
-        "reactions": 50,
+        "reactions": 52,
         "comments": 0,
         "shares": 0,
         "attachment": null,
