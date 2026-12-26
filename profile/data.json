@@ -1,70 +1,75 @@
 {
   "github": {
-    "stars": 367,
+    "stars": 413,
     "commits": 3651,
     "prs": 25,
-    "repos_counted": 27,
+    "repos_counted": 30,
     "languages": [
       {
         "name": "Python",
-        "bytes": 2008813,
-        "percentage": 72.32
+        "bytes": 2582374,
+        "percentage": 70.77
       },
       {
         "name": "TypeScript",
-        "bytes": 380714,
-        "percentage": 13.71
+        "bytes": 658858,
+        "percentage": 18.06
       },
       {
         "name": "R",
         "bytes": 314786,
-        "percentage": 11.33
+        "percentage": 8.63
+      },
+      {
+        "name": "Shell",
+        "bytes": 23360,
+        "percentage": 0.64
       },
       {
         "name": "SCSS",
         "bytes": 20222,
-        "percentage": 0.73
-      },
-      {
-        "name": "Shell",
-        "bytes": 20178,
-        "percentage": 0.73
+        "percentage": 0.55
       },
       {
         "name": "JavaScript",
-        "bytes": 16682,
-        "percentage": 0.6
-      },
-      {
-        "name": "CSS",
-        "bytes": 5038,
-        "percentage": 0.18
+        "bytes": 18552,
+        "percentage": 0.51
       },
       {
         "name": "Dockerfile",
-        "bytes": 4713,
-        "percentage": 0.17
+        "bytes": 11133,
+        "percentage": 0.31
+      },
+      {
+        "name": "CSS",
+        "bytes": 10076,
+        "percentage": 0.28
       },
       {
         "name": "Makefile",
-        "bytes": 2839,
-        "percentage": 0.1
+        "bytes": 3985,
+        "percentage": 0.11
       },
       {
         "name": "Ruby",
         "bytes": 1945,
-        "percentage": 0.07
+        "percentage": 0.05
+      },
+      {
+        "name": "Ragel",
+        "bytes": 1913,
+        "percentage": 0.05
       },
       {
         "name": "Smarty",
         "bytes": 1750,
-        "percentage": 0.06
+        "percentage": 0.05
       }
     ]
   },
-  "updated_at": "2026-12-25T09:13:55.802383+00:00",
+  "updated_at": "2026-12-26T08:49:51.870863+00:00",
   "scholar": {
-    "citations": 788,
+    "citations": 790,
     "h_index": 8,
     "citations_per_year": {
       "2019": 5,
@@ -74,7 +79,7 @@
       "2023": 81,
       "2024": 110,
       "2025": 148,
-      "2026": 288
+      "2026": 290
     }
   },
   "linkedin": {
@@ -86,7 +91,7 @@
         "date": "2026-12-22T08:11:23.973Z",
         "text": "Back from NeurIPS in Sydney! 🇦🇺\n\nTogether with my AWS colleagues, I presented 5 workshop papers on LLM optimization, merging, interpretability and evaluation, and hosted Q&A sessions and live AI demos at the Amazon booth.\n\nWhat excites me most is how quickly things are shifting. AI safety and reward hacking are now core topics across the field, and some of the most relevant talks come from philosophers. Many people are also actively working on automating AI research itself, which makes it hard to predict what conferences like NeurIPS will look like in 1-2 years.\n\nFeels great to be part of this community. Going into 2027 optimistic and a little cautious about what comes next.",
         "video": false,
-        "reactions": 56,
+        "reactions": 58,
         "comments": 0,
         "shares": 0,
         "attachment": null,
