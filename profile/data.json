@@ -62,9 +62,9 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T09:01:36.442251+00:00",
+  "updated_at": "2026-12-28T09:59:42.276630+00:00",
   "scholar": {
-    "citations": 793,
+    "citations": 798,
     "h_index": 8,
     "citations_per_year": {
       "2019": 5,
@@ -74,7 +74,7 @@
       "2023": 81,
       "2024": 110,
       "2025": 148,
-      "2026": 292
+      "2026": 298
     }
   },
   "linkedin": {
@@ -202,13 +202,30 @@
   },
   "x": {
     "profile": "https://x.com/n_kozodoi",
-    "fetched_at": "2026-12-23T17:45:40.622616+00:00",
+    "fetched_at": "2026-12-28T09:59:42.276386+00:00",
     "filter": {
       "method": "haiku",
       "model": "claude-haiku-5-5",
-      "signature": "7601e5cc13a61222"
+      "signature": "983074046b825ba6"
     },
     "posts": [
+      {
+        "id": "2136046636631798059",
+        "url": "https://x.com/n_kozodoi/status/2136046636631798059",
+        "date": "2026-12-24T10:29:38.000Z",
+        "text": "Me: finally mastered @bcherny’s setup with 6 Claude Code terminal tabs\n\nBoris: so, I do 95% of my work in Projects now 🙃",
+        "video": false,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "attachment": null,
+        "repost_of": null,
+        "quote_of": null,
+        "show": true,
+        "reason": "ai",
+        "duplicate_of": null,
+        "image": null
+      },
       {
         "id": "2128129414512652327",
         "url": "https://x.com/n_kozodoi/status/2128129414512652327",
